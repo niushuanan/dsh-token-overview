@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "kind": "xiaozhuang-dsh-plugin-export",
-  "createdAt": "2026-10-21T05:41:23.315052+00:00",
-  "sourceCommit": "5bcf7fdee1e0309c6fa6d2f43d512418e996b9ae",
+  "createdAt": "2026-12-03T15:38:33.628524+00:00",
+  "sourceCommit": "abc2de4429453f1245090be4fec37ec4a5a9593d",
   "sourceRepository": "https://github.com/niushuanan/xiaozhuang-dsh",
   "repository": "https://github.com/niushuanan/dsh-token-overview",
   "targetHarness": "0.2.1-alpha.1",
@@ -59,8 +59,8 @@
     },
     {
       "path": "payload/token-overview/product/plugins/token-overview/README.md",
-      "size": 9137,
-      "sha256": "8fc1b028421cd4393a3800d5d4861781ef944a3ebe7dc7de397fa0e2ab68c850"
+      "size": 9618,
+      "sha256": "9568540494d692dfde94b494790348238176a27f566ca332572048dffdc94573"
     },
     {
       "path": "payload/token-overview/product/plugins/token-overview/THIRD_PARTY_NOTICES.md",
@@ -79,8 +79,8 @@
     },
     {
       "path": "payload/token-overview/product/plugins/token-overview/assets/report.html",
-      "size": 159653,
-      "sha256": "4e51518b10e8005300ee2f3535545105cb0645c1663117cf30c29fd56b2eb348"
+      "size": 167014,
+      "sha256": "1cd392ef9aee17cdac43640acff6a8b973ee6a14ce5cadfb1b6c4197fa85dca2"
     },
     {
       "path": "payload/token-overview/product/plugins/token-overview/assets/token-overview-icon.png",

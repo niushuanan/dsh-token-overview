@@ -1,5 +1,7 @@
 # dsh-token-overview
 
+Growth momentum supports a 1–97-period moving average and views for platform contribution, cache reuse and model calls. Each view uses the report’s date, platform, model and day/week/month filters.
+
 **1.6.0** repairs OpenAI cached-input/output pricing column changes with a targeted shared-collector patch. Cumulative growth now projects one calendar month ahead using weekly patterns, trends and similar historical trajectories, with dashed forecasts, reference ranges and expected milestones for tokens, cost, calls and output under the existing filters. See [method and backtest limits](payload/token-overview/product/plugins/token-overview/GROWTH_FORECASTING.md).
 
 Current master targets Harness **0.2.1-alpha.1** and includes the native plugin upgrade made with [dsh-plugin-upgrade-skill](https://github.com/oh-my-dsh/dsh-plugin-upgrade-skill/). Download the current branch for this source update; existing releases retain their original version.
@@ -38,4 +40,4 @@ Current master ships complete native plugin folders and preserves each Settings 
 
 ## Source and license
 
-This repository is a one-way distribution mirror of [Xiaozhuang DSH](https://github.com/niushuanan/xiaozhuang-dsh), not an independent development source. It is synchronized from [committed main source](https://github.com/niushuanan/xiaozhuang-dsh/commit/5bcf7fdee1e0309c6fa6d2f43d512418e996b9ae); the latest tagged release remains [`xiaozhuang-v0.4.2`](https://github.com/niushuanan/dsh-token-overview/releases/tag/xiaozhuang-v0.4.2). Licensed under the [MIT License](LICENSE).
+This repository is a one-way distribution mirror of [Xiaozhuang DSH](https://github.com/niushuanan/xiaozhuang-dsh), not an independent development source. It is synchronized from [committed main source](https://github.com/niushuanan/xiaozhuang-dsh/commit/abc2de4429453f1245090be4fec37ec4a5a9593d); the latest tagged release remains [`xiaozhuang-v0.4.2`](https://github.com/niushuanan/dsh-token-overview/releases/tag/xiaozhuang-v0.4.2). Licensed under the [MIT License](LICENSE).
