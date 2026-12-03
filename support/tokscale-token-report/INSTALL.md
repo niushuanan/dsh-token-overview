@@ -17,3 +17,5 @@ caches belong in this distribution. This declaration replaces the obsolete
 embedded Skill copy; it does not remove any Skill installed on the user's machine.
 
 OpenAI pricing table repair: run the [column verifier](../../payload/token-overview/product/plugins/token-overview/support/test_pricing_columns.py) against the canonical Skill. If it reports the old fixed-position parser, follow the [targeted patch instructions](../../payload/token-overview/product/plugins/token-overview/support/README.md), then run the normal collection to reprice existing quantities. Do not add a second Skill copy or rewrite usage history.
+
+For Codex side-chat receipts, install the two Python helpers and apply the accounting patch following the [runtime instructions](../../payload/token-overview/product/plugins/token-overview/support/TOKSCALE_RUNTIME.md#codex-side-chat-accounting). After the next collection the client summary shows the verified side-chat usage in the selected date range.

@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "kind": "xiaozhuang-dsh-plugin-export",
-  "createdAt": "2026-12-03T17:46:33.349775+00:00",
-  "sourceCommit": "58d37592e62cf95ca8edf8c705e3a60099856350",
+  "createdAt": "2026-12-03T18:31:11.503110+00:00",
+  "sourceCommit": "68c63abb56626a019cba7bd9a40322025c3ccce9",
   "sourceRepository": "https://github.com/niushuanan/xiaozhuang-dsh",
   "repository": "https://github.com/niushuanan/dsh-token-overview",
   "targetHarness": "0.2.1-alpha.1",
@@ -79,8 +79,8 @@
     },
     {
       "path": "payload/token-overview/product/plugins/token-overview/assets/report.html",
-      "size": 167014,
-      "sha256": "1cd392ef9aee17cdac43640acff6a8b973ee6a14ce5cadfb1b6c4197fa85dca2"
+      "size": 168107,
+      "sha256": "9814b2d039d19f9b4b795a1493c72ddaf0050b4f252af405ce977b834b11020f"
     },
     {
       "path": "payload/token-overview/product/plugins/token-overview/assets/token-overview-icon.png",
@@ -144,8 +144,8 @@
     },
     {
       "path": "payload/token-overview/product/plugins/token-overview/lib/index.js",
-      "size": 39903,
-      "sha256": "e1ab0085478f5f6b17d33cdf64e7f7825390a65dadaa3ff8d8d9602d5a28fd56"
+      "size": 41586,
+      "sha256": "b41f243879aee31e9803f6d1cdf066a91e3dd19d054e3e5f02545609d655196b"
     },
     {
       "path": "payload/token-overview/product/plugins/token-overview/lib/journey.js",
@@ -224,8 +224,8 @@
     },
     {
       "path": "payload/token-overview/product/plugins/token-overview/src/index.js",
-      "size": 39903,
-      "sha256": "e1ab0085478f5f6b17d33cdf64e7f7825390a65dadaa3ff8d8d9602d5a28fd56"
+      "size": 41586,
+      "sha256": "b41f243879aee31e9803f6d1cdf066a91e3dd19d054e3e5f02545609d655196b"
     },
     {
       "path": "payload/token-overview/product/plugins/token-overview/src/journey.js",
@@ -244,13 +244,38 @@
     },
     {
       "path": "payload/token-overview/product/plugins/token-overview/support/TOKSCALE_RUNTIME.md",
-      "size": 1628,
-      "sha256": "3368b872f036335518ba1e704585b00e7f843f4cb1f2018364115240ed33f0a9"
+      "size": 2730,
+      "sha256": "e4727168741ca441d2e37af18e883ee21a560bdd069a28d7bbfbb40276e29180"
+    },
+    {
+      "path": "payload/token-overview/product/plugins/token-overview/support/codex-side-usage.patch",
+      "size": 3211,
+      "sha256": "df09853fbee4bda36099727b3f8e4a78af7d883ebe9602ba8a5f6cf6f7758117"
+    },
+    {
+      "path": "payload/token-overview/product/plugins/token-overview/support/codex_accounting.py",
+      "size": 3338,
+      "sha256": "e0bb535faf3581cde6aaabdf57cca5e1736c9c677047821350505f9949b55d53"
+    },
+    {
+      "path": "payload/token-overview/product/plugins/token-overview/support/codex_side_usage.py",
+      "size": 7000,
+      "sha256": "4aace90ad3cbca18fc0e38ae44ca6ff65582caab44bbb93a7f7f16d444b2ec64"
     },
     {
       "path": "payload/token-overview/product/plugins/token-overview/support/openai-pricing-columns.patch",
       "size": 4191,
       "sha256": "0e8e9600791b401217d15534247b83056fb71c9dd8e47c99b3e2da1be36cbfe6"
+    },
+    {
+      "path": "payload/token-overview/product/plugins/token-overview/support/test_codex_accounting.py",
+      "size": 2107,
+      "sha256": "eb0993a6a63473ec500d57649a7144a252295ae06a750e799a7ab88f0aeadeb4"
+    },
+    {
+      "path": "payload/token-overview/product/plugins/token-overview/support/test_codex_side_receipts.py",
+      "size": 2219,
+      "sha256": "b8b150f13d09780d0befff79a662047305775f49667f9145e9fda1ec0d6be28f"
     },
     {
       "path": "payload/token-overview/product/plugins/token-overview/support/test_pricing_columns.py",
