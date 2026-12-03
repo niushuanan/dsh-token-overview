@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "kind": "xiaozhuang-dsh-plugin-export",
-  "createdAt": "2026-12-03T15:38:33.628524+00:00",
-  "sourceCommit": "abc2de4429453f1245090be4fec37ec4a5a9593d",
+  "createdAt": "2026-12-03T17:46:33.349775+00:00",
+  "sourceCommit": "58d37592e62cf95ca8edf8c705e3a60099856350",
   "sourceRepository": "https://github.com/niushuanan/xiaozhuang-dsh",
   "repository": "https://github.com/niushuanan/dsh-token-overview",
   "targetHarness": "0.2.1-alpha.1",
@@ -59,8 +59,8 @@
     },
     {
       "path": "payload/token-overview/product/plugins/token-overview/README.md",
-      "size": 9618,
-      "sha256": "9568540494d692dfde94b494790348238176a27f566ca332572048dffdc94573"
+      "size": 9812,
+      "sha256": "eddf2d9de91930df5ed8144bb6f67b83b24259a373c2281cc18391a648200c2f"
     },
     {
       "path": "payload/token-overview/product/plugins/token-overview/THIRD_PARTY_NOTICES.md",
@@ -243,6 +243,11 @@
       "sha256": "d18cae2915efa31f8a5cfaf5c92ffd4c33a673492c905a02e907d10710d0c92f"
     },
     {
+      "path": "payload/token-overview/product/plugins/token-overview/support/TOKSCALE_RUNTIME.md",
+      "size": 1628,
+      "sha256": "3368b872f036335518ba1e704585b00e7f843f4cb1f2018364115240ed33f0a9"
+    },
+    {
       "path": "payload/token-overview/product/plugins/token-overview/support/openai-pricing-columns.patch",
       "size": 4191,
       "sha256": "0e8e9600791b401217d15534247b83056fb71c9dd8e47c99b3e2da1be36cbfe6"
@@ -251,6 +256,11 @@
       "path": "payload/token-overview/product/plugins/token-overview/support/test_pricing_columns.py",
       "size": 1439,
       "sha256": "10f1230998a8ef7282f1370c61352dbb61f3d1f2dbc7acfa77e989c200e90299"
+    },
+    {
+      "path": "payload/token-overview/product/plugins/token-overview/support/tokscale-compressed-history.patch",
+      "size": 6698,
+      "sha256": "cba5f085f433bb0864869e93849d582d79aa7963c2fd28bdda5bb921c6a2026e"
     },
     {
       "path": "payload/token-overview/product/plugins/token-overview/test/client-contract.test.mjs",
