@@ -1,6 +1,6 @@
 # dsh-token-overview
 
-用量排行榜沿用详细报表顶部的日期、平台和模型筛选。月榜直接显示各月前 10 天的用量与占比。点击周或月进入日榜，点击日期展开平台贡献和精确用量。
+用量排行榜沿用详细报表顶部的日期、平台和模型筛选。月榜按上海当天的日号，比较各月从月初至同日的累计 Token，同时显示累计量占该月所选时段总量的比例。点击周或月进入日榜，点击日期展开平台贡献和精确用量。
 
 安装 Tokscale 4.24.0 后，Token 总览可补录 Codex 压缩会话的用量。升级和校验见 [采集器说明](payload/token-overview/product/plugins/token-overview/support/TOKSCALE_RUNTIME.md)。
 

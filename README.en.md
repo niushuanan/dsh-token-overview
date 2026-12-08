@@ -1,6 +1,6 @@
 # dsh-token-overview
 
-Usage rankings share the detailed report’s date, platform, and model filters. The month view shows the busiest ten days’ usage and share. Open a week or month to rank its days, or expand a date for platform contributions and exact usage.
+Usage rankings share the detailed report’s date, platform, and model filters. The month view ranks usage from the start of each month through today’s day of the month in Shanghai. It also shows that usage as a share of the selected total for each month. Open a week or month to rank its days, or expand a date for platform contributions and exact usage.
 
 Token Overview restores usage from compressed Codex rollouts with Tokscale 4.24.0. Follow the [collector setup and verification guide](payload/token-overview/product/plugins/token-overview/support/TOKSCALE_RUNTIME.md).
 
