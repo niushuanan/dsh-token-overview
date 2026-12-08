@@ -1,5 +1,7 @@
 # dsh-token-overview
 
+The detailed report ranks usage by day, calendar week, or month. Filter by date, platform, model, and token type, or compare the ten busiest days in each period. Open a row for details and drill down to daily ranks without losing the original filters.
+
 Token Overview restores usage from compressed Codex rollouts with Tokscale 4.24.0. Follow the [collector setup and verification guide](payload/token-overview/product/plugins/token-overview/support/TOKSCALE_RUNTIME.md).
 
 Growth momentum supports a 1–97-period moving average and views for platform contribution, cache reuse and model calls. Each view uses the report’s date, platform, model and day/week/month filters.

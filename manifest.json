@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "kind": "xiaozhuang-dsh-plugin-export",
-  "createdAt": "2026-12-03T18:31:11.503110+00:00",
-  "sourceCommit": "68c63abb56626a019cba7bd9a40322025c3ccce9",
+  "createdAt": "2026-12-08T08:47:43.079791+00:00",
+  "sourceCommit": "8fedcdd40d506316bb5730b2babfa468e5236eed",
   "sourceRepository": "https://github.com/niushuanan/xiaozhuang-dsh",
   "repository": "https://github.com/niushuanan/dsh-token-overview",
   "targetHarness": "0.2.1-alpha.1",
@@ -59,8 +59,8 @@
     },
     {
       "path": "payload/token-overview/product/plugins/token-overview/README.md",
-      "size": 9812,
-      "sha256": "eddf2d9de91930df5ed8144bb6f67b83b24259a373c2281cc18391a648200c2f"
+      "size": 10583,
+      "sha256": "7071d032446b7440174ad9e6ba574ec44a7dc3784d260dadaf3b1da7b108d575"
     },
     {
       "path": "payload/token-overview/product/plugins/token-overview/THIRD_PARTY_NOTICES.md",
@@ -79,8 +79,8 @@
     },
     {
       "path": "payload/token-overview/product/plugins/token-overview/assets/report.html",
-      "size": 168107,
-      "sha256": "9814b2d039d19f9b4b795a1493c72ddaf0050b4f252af405ce977b834b11020f"
+      "size": 202854,
+      "sha256": "217dfe98c8aaa101a171595fc74d6f22821ab5252876d0719d71f2cc76f40342"
     },
     {
       "path": "payload/token-overview/product/plugins/token-overview/assets/token-overview-icon.png",
@@ -158,6 +158,11 @@
       "sha256": "7d7a16e27874d03b7c6de2c5d251fc3e6c9845fee54e9b7498ef8394189c275e"
     },
     {
+      "path": "payload/token-overview/product/plugins/token-overview/lib/ranking.js",
+      "size": 20279,
+      "sha256": "957b6334315e8f5d162aef31366cb54b4138f7ac77ec05ef78ec50d155ef8ba3"
+    },
+    {
       "path": "payload/token-overview/product/plugins/token-overview/package.json",
       "size": 755,
       "sha256": "4d9c274f8f7e7b41951aa45622f65f2ad44eabf826f92f83f5ecd6885205e9ff"
@@ -169,8 +174,8 @@
     },
     {
       "path": "payload/token-overview/product/plugins/token-overview/scripts/build.mjs",
-      "size": 2336,
-      "sha256": "3bc7a339fd04147c7e03000f476770366040b1fe7457cd61a8271fa568161099"
+      "size": 2837,
+      "sha256": "a91070e726766e82a64e027322ecada9a813a076e1496100a713dc26accff736"
     },
     {
       "path": "payload/token-overview/product/plugins/token-overview/src/client.js",
@@ -236,6 +241,11 @@
       "path": "payload/token-overview/product/plugins/token-overview/src/model-data.js",
       "size": 3632,
       "sha256": "7d7a16e27874d03b7c6de2c5d251fc3e6c9845fee54e9b7498ef8394189c275e"
+    },
+    {
+      "path": "payload/token-overview/product/plugins/token-overview/src/ranking.js",
+      "size": 20279,
+      "sha256": "957b6334315e8f5d162aef31366cb54b4138f7ac77ec05ef78ec50d155ef8ba3"
     },
     {
       "path": "payload/token-overview/product/plugins/token-overview/support/README.md",
@@ -316,6 +326,11 @@
       "path": "payload/token-overview/product/plugins/token-overview/test/model-data.test.mjs",
       "size": 2501,
       "sha256": "be6d6420e7693dd16b5a676bd61b995dced6bbb30ac94b81df0c611ea58dc663"
+    },
+    {
+      "path": "payload/token-overview/product/plugins/token-overview/test/ranking.test.mjs",
+      "size": 1993,
+      "sha256": "b2f76b7db81c6ab018104dc194fe9063e012840a98a08aacd48f7e9e4efb0a1c"
     },
     {
       "path": "payload/token-overview/product/plugins/token-overview/test/report.test.mjs",
